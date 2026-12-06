@@ -4,6 +4,24 @@ Turns an ambiguous business request ("how are sales doing, and can I trust the n
  
 - **Dataset:** `retail_sales_dataset.csv`, 1,000 transactions (1 Jan 2023 to 1 Jan 2024), 3 product categories
 - **Decision owner:** Retail Sales Manager (category focus, promotions, age-group targeting)
+
+## Executive Summary
+
+This project translates retail sales reporting requirements into a structured KPI dictionary and a measurable data quality framework.
+
+The analysis covers 1,000 retail transactions across three product categories from January 2023 to January 2024.
+
+Key findings:
+
+- Generated a business-focused dictionary containing 10 measurable KPIs.
+- Calculated total sales of 456,000 across 1,000 transactions.
+- Identified 2,514 units sold and an average order value of 456.
+- Implemented 30 automated data quality checks across five quality dimensions.
+- Identified a freshness issue caused by the historical nature of the dataset.
+- Tested the validation framework using a deliberately corrupted dataset containing nine injected defects.
+
+**Overall outcome:** A documented and testable data quality contract that defines how retail sales data should be validated before being used for business reporting.
+
 ## Deliverables
  
 | File | What it is |
